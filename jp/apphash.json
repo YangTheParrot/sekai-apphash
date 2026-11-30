@@ -2,18 +2,18 @@
     "production_android": {
         "package": "com.sega.pjsekai",
         "reported_package": "com.sega.pjsekai",
-        "app_hash": "833770f2-7169-40b3-bb69-c0d27f312156",
+        "app_hash": "6db704c5-ef80-4920-b7a4-bbddb7478093",
         "app_region": "jp",
-        "app_version": "7.1.0",
+        "app_version": "7.1.1",
         "app_platform": "android",
         "ab_version": "7.1.0"
     },
     "production_ios": {
         "package": "com.sega.pjsekai",
         "reported_package": "com.sega.pjsekai",
-        "app_hash": "833770f2-7169-40b3-bb69-c0d27f312156",
+        "app_hash": "6db704c5-ef80-4920-b7a4-bbddb7478093",
         "app_region": "jp",
-        "app_version": "7.1.0",
+        "app_version": "7.1.1",
         "app_platform": "ios",
         "ab_version": "7.1.0"
     }
