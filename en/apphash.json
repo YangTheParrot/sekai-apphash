@@ -2,18 +2,18 @@
     "production_android": {
         "package": "com.sega.ColorfulStage.en",
         "reported_package": "com.sega.ColorfulStage.en",
-        "app_hash": "6509628a-73ca-468f-aed7-25454d94cf34",
+        "app_hash": "043437c7-7a98-400c-ae3d-9be091ef9bf3",
         "app_region": "en",
-        "app_version": "6.1.5",
+        "app_version": "6.1.6",
         "app_platform": "android",
         "ab_version": "6.1.0"
     },
     "production_ios": {
         "package": "com.sega.ColorfulStage.en",
         "reported_package": "com.sega.ColorfulStage.en",
-        "app_hash": "6509628a-73ca-468f-aed7-25454d94cf34",
+        "app_hash": "043437c7-7a98-400c-ae3d-9be091ef9bf3",
         "app_region": "en",
-        "app_version": "6.1.5",
+        "app_version": "6.1.6",
         "app_platform": "ios",
         "ab_version": "6.1.0"
     }
